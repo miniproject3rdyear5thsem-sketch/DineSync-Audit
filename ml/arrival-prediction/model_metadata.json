@@ -1,0 +1,21 @@
+{
+    "model_name": "Random Forest",
+    "features": [
+        "distance_km",
+        "avg_speed_kmph",
+        "traffic_level",
+        "hour_of_day",
+        "day_of_week",
+        "is_weekend"
+    ],
+    "target": "travel_time_minutes",
+    "training_records": 2400,
+    "testing_records": 600,
+    "dataset_records": 3000,
+    "synthetic_data": true,
+    "metrics": {
+        "MAE": 3.26,
+        "RMSE": 4.752,
+        "R2": 0.9783
+    }
+}
